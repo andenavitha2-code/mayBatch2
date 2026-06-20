@@ -1,0 +1,25 @@
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f2f2;
+}
+.box{
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: "white";
+  border-radius: 10px;
+  box-shadow: 0 0 10px lightgray;
+}
+a{
+  display: block;
+  margin: 15px;
+  text-decoration: none;
+  color: blue;
+}
+a:hover{
+  color: red;
+}
+h2{
+  color: blue;
+}
